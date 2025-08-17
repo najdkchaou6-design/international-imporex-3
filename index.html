@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>International Imporex</title>
+<link rel="stylesheet" href="style.css">
+<link rel="shortcut icon" href="téléchargement222.jpg" type="image/x-icon">
+  <link rel="shortcut icon" href="téléchargement222.jpg" type="image/x-icon" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="container flex-between">
+      <a href="#accueil" class="brand" aria-label="Aller à l'accueil">
+        <span class="brand-logo" aria-hidden="true">II</span>
+        <span class="brand-name">International <strong>Imporex</strong></span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span class="bar" aria-hidden="true"></span>
+        <span class="bar" aria-hidden="true"></span>
+        <span class="bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#propos">À propos</a></li>
+          <li><a href="#produits">Produits</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a class="cart" href="#panier" aria-label="Aller au panier">
+        <span class="cart-icon" aria-hidden="true">🛒</span>
+        <span class="cart-count" aria-live="polite" aria-atomic="true">0</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="accueil" class="hero container">
+    <h1>International <span class="accent">Imporex</span></h1>
+    <p class="subtitle">
+      International Imporex est une entreprise tunisienne leader dans le domaine du commerce international,
+      spécialisée dans l'importation, l'exportation et la distribution en gros de produits.
+      Notre mission est de fournir des solutions commerciales innovantes et fiables à nos clients,
+      avec un fort accent sur la qualité et la livraison à temps.
+    </p>
+    <div class="cta-row">
+      <a href="#produits" class="btn primary">Découvrir nos produits</a>
+      <a href="#contact" class="btn outline">Nous contacter</a>
+    </div>
+  </section>
+
+  <!-- À propos -->
+  <section id="propos" class="about container">
+    <h2>À propos</h2>
+    <p>
+      Basée en Tunisie, notre équipe accompagne ses partenaires dans l'approvisionnement et la logistique
+      internationale. Fiabilité, qualité et délais respectés sont au cœur de notre engagement.
+    </p>
+  </section>
+
+  <!-- Produits -->
+  <section id="produits" class="products container">
+    <h2>Nos produits</h2>
+
+    <div class="grid">
+      <!-- Each card uses data attributes consumed by JS for the panier -->
+      <article class="card" data-name="Piment rouge" data-price="10" data-id="prd-1">
+        <img src="téléchargement (4).jpg" alt="Piment rouge" loading="lazy" />
+        <h3>Piment rouge</h3>
+        <p class="price">10 TND</p>
+        <button class="btn add-to-cart">Ajouter au panier</button>
+      </article>
+
+      <article class="card" data-name="Arachides" data-price="5" data-id="prd-2">
+        <img src="kakawia.jpg" alt="Arachides" loading="lazy" />
+        <h3>Arachides</h3>
+        <p class="price">5 TND</p>
+        <button class="btn add-to-cart">Ajouter au panier</button>
+      </article>
+
+      <article class="card" data-name="Haricots" data-price="4" data-id="prd-3">
+        <img src="téléchargement (2).jpg" alt="Haricots" loading="lazy" />
+        <h3>Haricots</h3>
+        <p class="price">4 TND</p>
+        <button class="btn add-to-cart">Ajouter au panier</button>
+      </article>
+
+      <article class="card" data-name="Fenouil" data-price="4" data-id="prd-4">
+        <img src="téléchargement (5).jpg" alt="Fenouil" loading="lazy" />
+        <h3>Fenouil</h3>
+        <p class="price">4 TND</p>
+        <button class="btn add-to-cart">Ajouter au panier</button>
+      </article>
+
+      <article class="card" data-name="Fèves" data-price="4" data-id="prd-5">
+        <img src="téléchargement (6).jpg" alt="Fèves" loading="lazy" />
+        <h3>Fèves</h3>
+        <p class="price">4 TND</p>
+        <button class="btn add-to-cart">Ajouter au panier</button>
+      </article>
+
+      <article class="card" data-name="Lentilles fines" data-price="4" data-id="prd-6">
+        <img src="téléchargement (7).jpg" alt="Lentilles fines" loading="lazy" />
+        <h3>Lentilles fines</h3>
+        <p class="price">4 TND</p>
+        <button class="btn add-to-cart">Ajouter au panier</button>
+      </article>
+
+      <article class="card" data-name="Lentilles épaisses" data-price="4.5" data-id="prd-7">
+        <img src="téléchargement (8).jpg" alt="Lentilles épaisses" loading="lazy" />
+        <h3>Lentilles épaisses</h3>
+        <p class="price">4.5 TND</p>
+        <button class="btn add-to-cart">Ajouter au panier</button>
+      </article>
+
+      <article class="card" data-name="Pois chiches" data-price="5.5" data-id="prd-8">
+        <img src="téléchargement (1).jpg" alt="Pois chiches" loading="lazy" />
+        <h3>Pois chiches</h3>
+        <p class="price">5.5 TND</p>
+        <button class="btn add-to-cart">Ajouter au panier</button>
+      </article>
+    </div>
+  </section>
+
+  <!-- Panier (mini-récap) -->
+  <section id="panier" class="cart-panel container" aria-live="polite">
+    <h2>Votre panier</h2>
+    <div class="cart-empty">Votre panier est vide.</div>
+    <ul class="cart-items" hidden></ul>
+    <div class="cart-total" hidden>
+      Total: <span class="total-value">0</span> TND
+    </div>
+    <div class="cart-actions" hidden>
+      <a href="#contact" class="btn primary">Passer commande</a>
+      <button class="btn outline clear-cart">Vider le panier</button>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact container">
+    <h2>📞 Contactez-nous</h2>
+    <p>Vous pouvez nous contacter directement par téléphone ou via le formulaire ci-dessous.</p>
+    <p>
+      <strong>Numéro de téléphone :</strong>
+      <a class="phone" href="tel:+21655066688">+216 55 066 688</a>
+    </p>
+
+    <form id="contact-form" novalidate>
+      <div class="form-row">
+        <label for="name">Nom</label>
+        <input id="name" name="name" type="text" required placeholder="Votre nom" />
+        <small class="error" aria-live="polite"></small>
+      </div>
+
+      <div class="form-row">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required placeholder="vous@exemple.com" />
+        <small class="error" aria-live="polite"></small>
+      </div>
+
+      <div class="form-row">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required placeholder="Votre message"></textarea>
+        <small class="error" aria-live="polite"></small>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn primary">Envoyer</button>
+        <a id="whatsapp-link" class="btn outline" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </form>
+  </section>
+
+  <button class="back-to-top" aria-label="Revenir en haut">↑</button>
+
+  <!-- Toast -->
+  <div id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
